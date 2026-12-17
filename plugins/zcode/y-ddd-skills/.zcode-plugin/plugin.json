@@ -1,0 +1,9 @@
+{
+  "name": "y-ddd-skills",
+  "version": "1.0.0",
+  "description": "DDD 领域驱动设计技能套件：核心概念与战略建模、四层架构、战术设计、新项目开发流程、遗留系统重构、代码审查。代码示例以 Java/Kotlin + Spring/JPA 为主。",
+  "author": {
+    "name": "7VVI"
+  },
+  "skills": "./skills"
+}
