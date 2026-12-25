@@ -1,0 +1,42 @@
+{
+  "name": "upgrade-impact-docs",
+  "version": "0.1.0",
+  "description": "Compare two releases or branches to generate a Markdown upgrade guide and an Excel test-impact analysis workbook.",
+  "author": {
+    "name": "zhangyuhong"
+  },
+  "homepage": "https://github.com/7VVI/hmoob-skills/tree/main/plugins/deepseek/upgrade-impact-docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/7VVI/hmoob-skills.git",
+    "directory": "plugins/deepseek/upgrade-impact-docs"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "scripts",
+    "config",
+    "assets",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  }
+}

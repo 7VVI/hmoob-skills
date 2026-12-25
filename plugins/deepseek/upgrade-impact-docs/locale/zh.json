@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "升级文档与影响域分析",
+    "description": "两个发布准备技能：upgrade-doc 对比两个版本或分支生成 Markdown 升级文档，impact-analysis 沿用团队现有表式生成《产品测试影响域分析表》xlsx。两者共用一次采集的 git、SQL、配置与 Java 调用链事实；脚本只依赖 Python 3.8+ 标准库。启用后说“生成升级文档”或“生成影响域分析表”，也可输入 /upgrade-doc 或 /impact-analysis。"
+  }
+}

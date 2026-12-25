@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Y-DDD skills",
+    "description": "Seven domain-driven design skills: core concepts and strategic modeling, four-layer architecture, tactical design, new-project workflow, legacy refactoring, and code review. Examples use Java/Kotlin with Spring/JPA. After enabling the bundle, describe your task or type /ddd-master to start."
+  }
+}

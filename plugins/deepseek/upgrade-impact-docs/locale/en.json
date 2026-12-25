@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Upgrade docs & impact analysis",
+    "description": "Two release-preparation skills. upgrade-doc renders a Markdown upgrade guide from a comparison of two releases or branches; impact-analysis renders an Excel test-impact workbook using the team's sheet layout. Both share one collection of git, SQL, configuration and Java call-chain facts. The scripts need only Python 3.8+ and its standard library. After enabling, ask for “生成升级文档” or “生成影响域分析表”, or type /upgrade-doc or /impact-analysis."
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Y-DDD skills">
+  <path d="M18 3.8 29.7 10.5v13L18 30.2 6.3 23.5v-13Z" fill="#DDF3F1" stroke="#0E7490" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M18 10.2 24.2 13.8v7.2L18 24.6l-6.2-3.6v-7.2Z" fill="#0E7490" stroke="#0E7490" stroke-width="1.2" stroke-linejoin="round"/>
+  <circle cx="18" cy="17.4" r="2.4" fill="#ECFEFF"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Upgrade docs and impact analysis">
+  <path d="M9 4h11l7 7v19a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" fill="#DDF3F1" stroke="#0E7490" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M20 4v5a2 2 0 0 0 2 2h5" fill="#B7E4E0" stroke="#0E7490" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M18 25V14m0 0-4.5 4.5M18 14l4.5 4.5" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
