@@ -79,10 +79,12 @@ DSH 的索引把每个版本固定到一个完整 Git 提交。发布或更新�
 
 不经过市场时，可在 **Plugins → Add plugin** 选择某个插件目录，或让 Agent 用 `plugin_manager` 的 `install_bundle` 安装绝对目录。本地目录安装是链接，适合开发；正式使用请通过上面的市场索引安装固定提交版本。
 
-## 验证记录
+## 兼容性与验证
 
-DSH 运行时版本：`0.3.0-rc.4`。
+当前版本面向 DSH `0.3.0-rc.4`（`engines.dsh: ^0.3.0-rc.4`）。
 
-- 两个 Host 入口通过 Node 语法检查，并用模拟 `ctx.skills` 验证可列出 7 + 2 个技能、读取正文、解析各自 Base directory。
-- `upgrade-impact-docs` 的 42 个 Python 单元测试全部通过。
-- `index.json` 用运行中 DSH 自带的 `parseMarketIndex` 校验通过；实际安装与市场加载结果见交付说明。
+- 两个 Host 入口通过 Node 语法检查，并用模拟 `ctx.skills` 验证可列出 7 + 2 个技能、按需读取正文并解析各自的 Base directory。
+- `upgrade-impact-docs` 的 42 个 Python 单元测试全部通过；安装后的 `scripts/release_docs.py --help` 可正常运行。
+- `index.json` 用 DSH 自带的 `parseMarketIndex` 按 Raw、`git+https` 根目录、`git+https?path=...` 三种地址形态校验通过，并生成正确的提交固定安装参数。
+- 在 Windows 的 DSH Desktop `0.3.0-rc.4` 上，按索引生成的固定提交 Git 参数可从 GitHub 安装两个包，安装结果为 `application: applied`；会话技能目录随即出现 7 个 DDD 技能、`upgrade-doc` 和 `impact-analysis`，`skill` 工具能从安装目录加载正文并返回正确的 Base directory。
+- 插件图标和发现页的视觉呈现未通过截图验证；`plugins/deepseek/README.md` 所列的 Git 索引源是实际验证过的添加方式。
