@@ -11,24 +11,74 @@
 
 两个插件分别从同名的 [ZCode 版](../zcode/) 迁移，业务技能内容一致；DSH 版增加了插件清单、Host 入口、图标与中英文插件介绍，并改写了技能中依赖平台的位置。
 
-## 在 DSH 中添加本插件市场
+## DSH 集成流程（图文）
 
-DSH 的自定义插件市场（**Custom plugin indexes**）目前是实验功能，需要先在插件页启用：
+下面是在 Windows 版 DeepSeek Harness Desktop `0.3.0-rc.4` 简体中文界面中，把本仓库作为插件市场接入、并安装两个插件的完整流程。截图来自交付时的实际 DSH 界面。
 
-1. 打开 DeepSeek Harness 的 **Plugins（插件）** 页面。
-2. 在 **Experimental plugins（实验性插件）** 中找到 **Custom plugin indexes（自定义插件索引）**，打开开关。页面会出现 **Discover（发现）** 标签页。
-3. 进入 **Discover → Add index source（添加索引源）**，填入下面任一地址并保存：
-   - Git 索引源（推荐）：`git+https://github.com/7VVI/hmoob-skills.git`
-   - 或者仓库根目录 `index.json` 的 Raw 地址：`https://raw.githubusercontent.com/7VVI/hmoob-skills/main/index.json`
+### 第 1 步：启用“自定义插件索引”
 
-仓库根目录的 [index.json](../../index.json) 是 DSH 市场索引（格式 `format: 1`），与 ZCode 用的 [marketplace.json](../../marketplace.json) 相互独立，可以同时存在。
+打开左侧的 **插件（Plugins）** 页面，在 **实验性插件** 列表中找到 **自定义插件索引**，打开右侧开关。它的说明是：在插件页添加“发现”标签页，从你添加的插件索引中浏览和安装插件。
 
-## 从市场安装
+![在实验性插件中开启自定义插件索引](images/01-enable-custom-plugin-indexes.png)
 
-1. 在 **Discover** 中选择 `Hmoob Skills / Hmoob 技能市场` 索引源，可以找到 `y-ddd-skills` 和 `upgrade-impact-docs`。
-2. 打开插件卡片，点击 **Install（安装）**，核对版本与 Git 来源后确认。索引固定到完整提交 SHA 和 `plugins/deepseek/<插件名>` 目录，DSH 安装的是该提交的包。
-3. 安装完成后在 **Plugins → Installed** 确认两个 plugin 行均为启用状态。之后新开或继续会话，技能会出现在技能目录中。
-4. 更新：发布新版本后更新根 `index.json` 的版本号和提交 SHA，在市场的插件页或 **Update available** 更新。
+开启后，插件页顶部会出现 **已安装** 与 **发现** 两个标签页。这一步只是打开 DSH 的自定义插件市场功能，不会安装任何插件。
+
+### 第 2 步：添加本仓库的索引源
+
+切到 **发现** 标签页：
+
+- 还没有任何索引源时，点击页面中的 **添加索引源**；
+- 已经添加过其它索引源时，点击左上角的索引源选择器，选择 **管理索引源…**。
+
+在打开的 **索引源** 弹窗中，在 **源地址** 填入：
+
+```text
+git+https://github.com/7VVI/hmoob-skills.git
+```
+
+点击 **添加**。添加成功后，弹窗的 **已添加的索引源** 会显示 **Hmoob 技能市场** 及它的 Git 地址：
+
+![在索引源弹窗中填写 Git 地址并添加](images/02-add-index-source.png)
+
+注意事项：
+
+- DSH 会通过 Git 读取仓库默认分支根目录的 [index.json](../../index.json)；不要填成 `marketplace.json`（那是 ZCode 的市场清单），也不要填成某个插件子目录。
+- 发现页左上角的索引源选择器可能把地址简写为 `github:7VVI/hmoob-skills`，它和这里添加的是同一个源。
+- Raw JSON 地址 `https://raw.githubusercontent.com/7VVI/hmoob-skills/main/index.json` 也可以作为源，但当前实际验证过的添加方式是上面的 Git 地址。
+
+### 第 3 步：在“发现”中安装两个插件
+
+索引加载后，**发现** 标签页会列出两张插件卡片：
+
+| 卡片显示名 | 包名 | 版本 | 内容 |
+|---|---|---|---|
+| DDD 领域驱动设计技能套件 | `y-ddd-skills` | `1.0.0` | 7 个 DDD 技能 |
+| 升级文档与影响域分析 | `upgrade-impact-docs` | `0.1.0` | `upgrade-doc` 与 `impact-analysis` |
+
+![发现页中的两个插件卡片](images/03-discover-and-install.png)
+
+分别点击每张卡片右侧的 **安装**，在弹出的确认框核对来源仓库为 `7VVI/hmoob-skills`、目录分别为 `plugins/deepseek/y-ddd-skills` 和 `plugins/deepseek/upgrade-impact-docs`、版本与索引一致后确认。两个插件需要各自安装一次。索引把版本固定到完整 Git 提交，安装的是该提交下的包，不是未固定的 `main` 最新代码。
+
+### 第 4 步：确认启用并开始使用
+
+安装完成后回到 **插件 → 已安装**，在 **已安装插件** 下确认出现 `Y-DDD 技能套件` 和 `升级文档与影响域分析`，并且两个条目各自的开关处于开启状态。刚安装完如果列表未刷新，可点击右上角的 **刷新** 或重新打开插件页。
+
+不需要手动配置技能目录。两个 Host 插件启用后会向 DSH 的技能注册表注册包内 `skills/` 中的技能：
+
+| 安装的插件 | 会话中出现的技能 |
+|---|---|
+| `y-ddd-skills` | `ddd-master`、`ddd-core-concepts`、`ddd-architecture`、`ddd-tactical-design`、`ddd-new-project`、`ddd-refactoring`、`ddd-code-review` |
+| `upgrade-impact-docs` | `upgrade-doc`、`impact-analysis` |
+
+之后直接描述需求即可自动匹配；也可以首行输入 `/ddd-master`、`/upgrade-doc` 或 `/impact-analysis` 显式调用。如果旧会话没有显示新技能，新开一个会话即可。
+
+### 常见误区：“添加插件”弹窗不是添加插件市场
+
+插件页右上角的 **+ 添加插件** 按钮及其弹窗，是用来直接安装某一个插件包的，不是添加市场索引的入口。弹窗里的 **安装源 → 自定义地址** 是 npm registry / 私有镜像地址的设置，不是 Git 仓库地址，也不是插件市场地址。
+
+![错误入口：添加插件弹窗不是添加插件市场](images/wrong-entry-add-plugin-dialog.png)
+
+不要在那里填本仓库地址：仓库根目录没有 `package.json`，这样做无法添加市场，也不能一次安装两个插件。只有绕过市场、想本地调试单个插件时，才在“添加插件”的输入框里填写具体插件目录（例如 `C:\Users\you\hmoob-skills\plugins\deepseek\y-ddd-skills`），两个插件分别安装。
 
 ## 使用
 

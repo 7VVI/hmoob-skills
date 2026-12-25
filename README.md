@@ -16,7 +16,8 @@
 │   │   ├── y-ddd-skills/     DDD 领域驱动设计技能套件
 │   │   └── upgrade-impact-docs/  版本升级文档与提测影响域分析表生成插件
 │   ├── deepseek/             DeepSeek Harness 插件（DSH bundle）
-│   │   ├── README.md         平台说明、市场安装方法与维护说明
+│   │   ├── README.md         平台说明、图文集成流程、市场安装与维护说明
+│   │   ├── images/           集成流程截图
 │   │   ├── y-ddd-skills/     DDD 领域驱动设计技能套件
 │   │   └── upgrade-impact-docs/  版本升级文档与提测影响域分析表生成插件
 │   └── doubao/               豆包插件（预留，规划中）
@@ -48,15 +49,20 @@
 
 ### DeepSeek Harness
 
-1. 在 DSH 的 **Plugins → Experimental plugins** 启用 **Custom plugin indexes**。
-2. 打开 **Plugins → Discover → Add index source**，添加：
+完整的操作步骤和界面截图见 [DeepSeek Harness 集成流程（图文）](plugins/deepseek/README.md)。速查步骤：
+
+1. 在 DSH 的 **插件 → 实验性插件** 中开启 **自定义插件索引**，插件页顶部会出现 **发现** 标签页。
+2. 切到 **发现**：首次使用点 **添加索引源**；已有索引源时点左上角的索引源选择器，再选 **管理索引源…**。在 **索引源** 弹窗的 **源地址** 中填写：
 
    ```text
    git+https://github.com/7VVI/hmoob-skills.git
    ```
 
-   也可使用 Raw 地址 `https://raw.githubusercontent.com/7VVI/hmoob-skills/main/index.json`。
-3. 在 **Discover** 的 `Hmoob Skills / Hmoob 技能市场` 中找到 `y-ddd-skills` 与 `upgrade-impact-docs`，打开卡片点击 **Install** 并确认来源。
+   点击 **添加**。成功后 **已添加的索引源** 下会出现 **Hmoob 技能市场**。Git 索引源实际验证可用；Raw 地址 `https://raw.githubusercontent.com/7VVI/hmoob-skills/main/index.json` 可作为备用。
+3. 在 **发现** 的 `github:7VVI/hmoob-skills` / **Hmoob 技能市场** 下找到 `DDD 领域驱动设计技能套件`（`y-ddd-skills`）与 `升级文档与影响域分析`（`upgrade-impact-docs`）两张卡片，分别点击 **安装**，核对来源后确认。
+4. 回到 **插件 → 已安装**，确认两个插件及其开关都已启用，然后到会话中使用技能。
+
+> 注意：插件页右上角的 **+ 添加插件** 弹窗用于安装单个插件包，不是添加插件市场的地方；其中的“安装源 → 自定义地址”是 npm 镜像设置，不要填本仓库地址。
 
 安装后的技能可直接对话触发，也可用 `/ddd-master`、`/upgrade-doc`、`/impact-analysis` 显式调用。详见 [DeepSeek Harness 插件说明](plugins/deepseek/README.md)。
 
