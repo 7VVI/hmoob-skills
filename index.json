@@ -62,11 +62,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798191845,
+          "publishTimestamp": 1798195004,
           "source": {
             "type": "git",
             "url": "https://github.com/7VVI/hmoob-skills",
-            "commit": "2b9be3373e1471d459a34a691b021e39063dbf8b",
+            "commit": "7e18e33fccb8123552faba3672ff79f5d6bd36f5",
             "path": "plugins/deepseek/y-ddd-skills"
           },
           "engines": {
@@ -110,12 +110,60 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1798191845,
+          "publishTimestamp": 1798195004,
           "source": {
             "type": "git",
             "url": "https://github.com/7VVI/hmoob-skills",
-            "commit": "2b9be3373e1471d459a34a691b021e39063dbf8b",
+            "commit": "7e18e33fccb8123552faba3672ff79f5d6bd36f5",
             "path": "plugins/deepseek/upgrade-impact-docs"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "realtime-data-engineer",
+      "title": {
+        "en": "Realtime data engineer",
+        "zh": "实时数据工程师"
+      },
+      "description": {
+        "en": "Six Flink and realtime data engineering skills: requirement review, task development, data quality monitoring, Flink SQL code review, lineage impact analysis, and newcomer onboarding. After enabling, describe your task or type /realtime-task-development to start.",
+        "zh": "6 个实时数据工程技能：实时需求评审、实时任务开发、数据质量监控、Flink SQL Code Review、数据血缘影响分析、新人成长路径。启用后直接描述任务，或输入 /realtime-task-development 开始。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJSZWFsdGltZSBkYXRhIGVuZ2luZWVyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMEVBNUE0Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE1NUU3NSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjYmcpIi8+CiAgPGcgZmlsbD0iI0YwRkRGQSIgb3BhY2l0eT0iMC45MiI+CiAgICA8cmVjdCB4PSIxNCIgeT0iMzQiIHdpZHRoPSI3IiBoZWlnaHQ9IjE0IiByeD0iMi41Ii8+CiAgICA8cmVjdCB4PSIyNSIgeT0iMjciIHdpZHRoPSI3IiBoZWlnaHQ9IjIxIiByeD0iMi41Ii8+CiAgICA8cmVjdCB4PSIzNiIgeT0iMjAiIHdpZHRoPSI3IiBoZWlnaHQ9IjI4IiByeD0iMi41Ii8+CiAgPC9nPgogIDxwYXRoIGQ9Ik0xMiAyNCBDMTkgMTgsIDI1IDMwLCAzMiAyNCBTNDYgMTgsIDUyIDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM2N0U4RjkiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSI1MiIgY3k9IjI0IiByPSIzIiBmaWxsPSIjQTVGM0ZDIi8+Cjwvc3ZnPgo=",
+      "author": "7VVI",
+      "homepage": "https://github.com/7VVI/hmoob-skills/tree/main/plugins/deepseek/realtime-data-engineer",
+      "repository": {
+        "url": "https://github.com/7VVI/hmoob-skills",
+        "directory": "plugins/deepseek/realtime-data-engineer"
+      },
+      "metadata": {
+        "category": "developer-tools",
+        "labels": [
+          "skills"
+        ],
+        "keywords": [
+          "实时数据工程师",
+          "Flink",
+          "Flink SQL",
+          "实时计算",
+          "DQC",
+          "血缘分析",
+          "realtime data engineering"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798195004,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/7VVI/hmoob-skills",
+            "commit": "7e18e33fccb8123552faba3672ff79f5d6bd36f5",
+            "path": "plugins/deepseek/realtime-data-engineer"
           },
           "engines": {
             "dsh": "^0.3.0-rc.4"
