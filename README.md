@@ -10,7 +10,8 @@
 ├── plugins/                  插件，按适配平台分目录
 │   ├── zcode/                ZCode 插件
 │   │   ├── README.md         平台说明与安装方法
-│   │   └── y-ddd-skills/     DDD 领域驱动设计技能套件
+│   │   ├── y-ddd-skills/     DDD 领域驱动设计技能套件
+│   │   └── upgrade-impact-docs/  版本升级文档与提测影响域分析表生成插件
 │   └── doubao/               豆包插件（预留，规划中）
 └── skills/                   不绑定平台的独立 Skill（预留，暂空）
 ```
@@ -20,6 +21,7 @@
 | 平台 | 名称 | 说明 | 版本 |
 |---|---|---|---|
 | ZCode | [y-ddd-skills](plugins/zcode/y-ddd-skills/) | DDD 领域驱动设计技能套件：核心概念、四层架构、战术设计、新项目开发、遗留系统重构、代码审查 | 1.0.0 |
+| ZCode | [upgrade-impact-docs](plugins/zcode/upgrade-impact-docs/) | 对比两个版本或分支，自动生成升级文档（Markdown）与提测影响域分析表（xlsx） | 0.1.0 |
 
 ## 约定
 

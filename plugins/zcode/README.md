@@ -7,6 +7,7 @@
 | 插件 | 说明 | 版本 |
 |---|---|---|
 | [y-ddd-skills](y-ddd-skills/) | DDD 领域驱动设计技能套件 | 1.0.0 |
+| [upgrade-impact-docs](upgrade-impact-docs/) | 对比两个版本或分支，自动生成升级文档（Markdown）与提测影响域分析表（xlsx） | 0.1.0 |
 
 ## 插件格式
 

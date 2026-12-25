@@ -1,0 +1,87 @@
+{
+  "_说明": "versions：版本号 → git 引用。已发布版本填 Release 标签（开发分支的最后一个提交往往早于实际发布，不能当基线）；正在开发的版本填分支名。1.7.0 暂时指向 master（合并后的产物才包含 master 上的其它改动），发布打标签后改成 hi-agriculture_v1.7.0_Release_*。RC 版本号（如 1.6.0RC2）按 tagPattern 自动找标签，不用写在这里。",
+  "project": {
+    "name": "hi-agriculture",
+    "product": "农机导航管家售后服务",
+    "defaultBranch": "master"
+  },
+  "tagPattern": "hi-agriculture_v{version}",
+  "versions": {
+    "1.4.0": "hi-agriculture_v1.4.0_Release_20260828",
+    "1.5.0": "hi-agriculture_v1.5.0_Release_20261106",
+    "1.6.0": "hi-agriculture_v1.6.0_Release_20261201",
+    "1.7.0": "master"
+  },
+  "dockerModules": [
+    {
+      "name": "hi-agriculture-backend",
+      "artifact": "hi-agriculture-admin.jar",
+      "dockerfile": "Dockerfile",
+      "paths": [
+        "pom.xml",
+        "Dockerfile",
+        "bin/",
+        "sql/",
+        "hi-agriculture-admin/",
+        "hi-agriculture-common/",
+        "hi-agriculture-framework/",
+        "hi-agriculture-system/",
+        "hi-agriculture-quartz/",
+        "hi-agriculture-generator/",
+        "hi-agriculture-receive/",
+        "hi-agriculture-mqtt/",
+        "hi-agriculture-sms/",
+        "hi-agriculture-mail/",
+        "hi-agriculture-oss/",
+        "hi-agriculture-oauth2/",
+        "hi-agriculture-tcp/"
+      ]
+    }
+  ],
+  "codeModules": {
+    "hi-agriculture-admin": "后台 Web 入口（控制器 / 鉴权 / 配置）",
+    "hi-agriculture-common": "公共工具与基础类",
+    "hi-agriculture-framework": "框架配置（Security / MyBatis-Plus / Redis）",
+    "hi-agriculture-system": "系统管理服务",
+    "hi-agriculture-quartz": "定时任务",
+    "hi-agriculture-generator": "代码生成",
+    "hi-agriculture-receive": "设备数据接收 / ClickHouse / 花键",
+    "hi-agriculture-mqtt": "MQTT 通信 / OTA / 设备日志",
+    "hi-agriculture-tcp": "大田平台 TCP 直传",
+    "hi-agriculture-oauth2": "OAuth2 开放授权",
+    "hi-agriculture-sms": "短信服务",
+    "hi-agriculture-mail": "邮件服务",
+    "hi-agriculture-oss": "对象存储",
+    "sql": "数据库脚本"
+  },
+  "sql": {
+    "defaultDatabase": "mysql",
+    "maxInlineLines": 80,
+    "databaseOrder": ["mysql", "clickhouse"],
+    "databases": {
+      "mysql": { "label": "MySQL", "hint": "hi_ag 库" },
+      "clickhouse": { "label": "ClickHouse", "hint": "hi_Agriculture 库" }
+    },
+    "extraSignals": {
+      "clickhouse": ["\\bhi_Agriculture\\.", "\\bdw_iot\\."]
+    }
+  },
+  "impact": {
+    "applicant": "黄斌",
+    "owners": {
+      "hi-agriculture-backend": "@张玉红(攻城狮🦁)",
+      "app/小程序": "@黄修尧"
+    },
+    "outputDir": "doc",
+    "rc": "RC1",
+    "appendix": true,
+    "fileName": "{product} {project}{version_num} 产品测试影响域分析表.xlsx",
+    "extraRows": [
+      { "module": "app/小程序", "placeholder": true }
+    ]
+  },
+  "upgradeDoc": {
+    "output": "doc/升级文档-{version}.md",
+    "title": "{project} 升级文档 — {version}"
+  }
+}

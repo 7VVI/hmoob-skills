@@ -1,0 +1,9 @@
+{
+  "name": "upgrade-impact-docs",
+  "version": "0.1.0",
+  "description": "对比两个版本或分支，自动生成升级文档（Markdown）和提测影响域分析表（xlsx）",
+  "author": {
+    "name": "zhangyuhong"
+  },
+  "skills": "./skills"
+}
