@@ -141,5 +141,6 @@ DSH 的索引把每个版本固定到一个完整 Git 提交。发布或更新�
 - 三个 Host 入口通过 Node 语法检查，并用模拟 `ctx.skills` 验证可列出 7 + 2 + 6 = 15 个技能、按需读取正文并解析各自的 Base directory。
 - `upgrade-impact-docs` 的 42 个 Python 单元测试全部通过；安装后的 `scripts/release_docs.py --help` 可正常运行。
 - `index.json` 用 DSH 自带的 `parseMarketIndex` 按 Raw、`git+https` 根目录、`git+https?path=...` 三种地址形态校验通过，并生成正确的提交固定安装参数。
-- 在 Windows 的 DSH Desktop `0.3.0-rc.4` 上，按索引生成的固定提交 Git 参数可从 GitHub 安装两个包，安装结果为 `application: applied`；会话技能目录随即出现 7 个 DDD 技能、`upgrade-doc` 和 `impact-analysis`，`skill` 工具能从安装目录加载正文并返回正确的 Base directory。
+- 在 Windows 的 DSH Desktop `0.3.0-rc.4` 上，三个包都已按索引生成的固定提交 Git 参数从 GitHub 安装成功，结果为 `application: applied`；会话技能目录出现 7 + 2 + 6 = 15 个技能，`skill` 工具能从安装目录加载正文并返回正确的 Base directory。`realtime-data-engineer` 已从本机 `@local/realtime-data-engineer` 链接切换为仓库市场包。
+- ZCode 版的清单、`skills` 路径、技能目录名与 `SKILL.md` 的 `name` 一致性，以及 `marketplace.json` 中三个条目与包版本的一致性已做静态校验；当前会话未在 ZCode 客户端内执行安装验证。
 - 插件图标和发现页的视觉呈现未通过截图验证；`plugins/deepseek/README.md` 所列的 Git 索引源是实际验证过的添加方式。
