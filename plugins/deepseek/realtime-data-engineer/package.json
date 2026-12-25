@@ -1,0 +1,40 @@
+{
+  "name": "realtime-data-engineer",
+  "version": "1.0.0",
+  "description": "Six Flink and realtime data engineering skills: requirement review, task development, data quality monitoring, Flink SQL code review, lineage impact analysis, and newcomer onboarding.",
+  "author": {
+    "name": "7VVI",
+    "url": "https://github.com/7VVI"
+  },
+  "homepage": "https://github.com/7VVI/hmoob-skills/tree/main/plugins/deepseek/realtime-data-engineer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/7VVI/hmoob-skills.git",
+    "directory": "plugins/deepseek/realtime-data-engineer"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  }
+}

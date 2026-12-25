@@ -1,0 +1,10 @@
+{
+  "name": "realtime-data-engineer",
+  "version": "1.0.0",
+  "description": "实时数据工程师技能套件：实时需求评审、任务开发、数据质量监控、Flink SQL 代码审查、数据血缘影响分析、新人成长路径。",
+  "author": {
+    "name": "7VVI",
+    "url": "https://github.com/7VVI"
+  },
+  "skills": "./skills"
+}

@@ -37,6 +37,10 @@ const PLUGINS = [
     directory: "plugins/deepseek/upgrade-impact-docs",
     keywords: ["升级文档", "影响域分析", "release notes", "upgrade guide", "impact analysis", "xlsx", "Markdown"],
   },
+  {
+    directory: "plugins/deepseek/realtime-data-engineer",
+    keywords: ["实时数据工程师", "Flink", "Flink SQL", "实时计算", "DQC", "血缘分析", "realtime data engineering"],
+  },
 ];
 
 async function readJson(file) {
