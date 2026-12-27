@@ -62,11 +62,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798195004,
+          "publishTimestamp": 1798337637,
           "source": {
             "type": "git",
             "url": "https://github.com/7VVI/hmoob-skills",
-            "commit": "7e18e33fccb8123552faba3672ff79f5d6bd36f5",
+            "commit": "8a122a099da7d82a98d380c5c9002fa6f697483c",
             "path": "plugins/deepseek/y-ddd-skills"
           },
           "engines": {
@@ -110,11 +110,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1798195004,
+          "publishTimestamp": 1798337637,
           "source": {
             "type": "git",
             "url": "https://github.com/7VVI/hmoob-skills",
-            "commit": "7e18e33fccb8123552faba3672ff79f5d6bd36f5",
+            "commit": "8a122a099da7d82a98d380c5c9002fa6f697483c",
             "path": "plugins/deepseek/upgrade-impact-docs"
           },
           "engines": {
@@ -158,12 +158,61 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798195004,
+          "publishTimestamp": 1798337637,
           "source": {
             "type": "git",
             "url": "https://github.com/7VVI/hmoob-skills",
-            "commit": "7e18e33fccb8123552faba3672ff79f5d6bd36f5",
+            "commit": "8a122a099da7d82a98d380c5c9002fa6f697483c",
             "path": "plugins/deepseek/realtime-data-engineer"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "springboot-ddd-tdd",
+      "title": {
+        "en": "Spring Boot DDD + TDD",
+        "zh": "Spring Boot 业务开发（DDD + TDD）"
+      },
+      "description": {
+        "en": "One skill for writing Spring Boot business backends the same way every time: DDD-style layering with behavior on entities, coding conventions that defer to the project's existing infrastructure, and test-driven development that starts from a failing test (JUnit 5 + Mockito, Maven or Gradle). Built for MyBatis-Plus services. After enabling, describe your task or type /springboot-ddd-tdd to start.",
+        "zh": "1 个技能：Spring Boot 业务后端的统一写法——DDD 领域模型分层（规则写在实体上）、以项目既有为准的编码规范、先写失败测试的 TDD 流程，附领域建模、测试策略和各层代码模式三份参考。面向 MyBatis-Plus 技术栈。启用后直接描述任务，或输入 /springboot-ddd-tdd 开始。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlNwcmluZyBCb290IERERCBhbmQgVEREIj4KICA8cGF0aCBkPSJNMTUgMyAyNSA5IDE1IDE1IDUgOVoiIGZpbGw9IiNEREYzRjEiIHN0cm9rZT0iIzBFNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTUgMTUuNSAxNSAyMS41IDI1IDE1LjVNNSAyMS41IDE1IDI3LjUgMjUgMjEuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMEU3NDkwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjI5LjUiIGN5PSIyOC41IiByPSI1LjUiIGZpbGw9IiNFQ0ZFRkYiIHN0cm9rZT0iIzBGNzY2RSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8cGF0aCBkPSJtMjYuOSAyOC41IDEuOSAxLjkgMy42LTMuOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMEY3NjZFIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=",
+      "author": "zhangyuhong",
+      "homepage": "https://github.com/7VVI/hmoob-skills/tree/main/plugins/deepseek/springboot-ddd-tdd",
+      "repository": {
+        "url": "https://github.com/7VVI/hmoob-skills",
+        "directory": "plugins/deepseek/springboot-ddd-tdd"
+      },
+      "metadata": {
+        "category": "developer-tools",
+        "labels": [
+          "skills"
+        ],
+        "keywords": [
+          "Spring Boot",
+          "DDD",
+          "TDD",
+          "领域驱动设计",
+          "测试驱动开发",
+          "MyBatis-Plus",
+          "Java",
+          "编码规范"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798337637,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/7VVI/hmoob-skills",
+            "commit": "8a122a099da7d82a98d380c5c9002fa6f697483c",
+            "path": "plugins/deepseek/springboot-ddd-tdd"
           },
           "engines": {
             "dsh": "^0.3.0-rc.4"
