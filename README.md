@@ -25,7 +25,9 @@
 │   │   ├── realtime-data-engineer/  实时数据工程师技能套件
 │   │   └── springboot-ddd-tdd/  Spring Boot 业务开发（DDD + TDD）统一写法
 │   └── doubao/               豆包插件（预留，规划中）
-└── skills/                   不绑定平台的独立 Skill（预留，暂空）
+├── skills/                   不绑定平台的独立 Skill
+│   ├── README.md             目录说明
+│   └── springboot-ddd-tdd/   Spring Boot 业务开发（DDD + TDD）统一写法，与同名插件里的技能是同一份内容
 ```
 
 ## 现有内容
@@ -40,13 +42,14 @@
 | DeepSeek Harness | [realtime-data-engineer](plugins/deepseek/realtime-data-engineer/) | 同一套实时数据工程技能的 DSH 原生插件：6 个技能，面向阿里云 VVR + Flink SQL | 1.0.0 |
 | ZCode | [springboot-ddd-tdd](plugins/zcode/springboot-ddd-tdd/) | Spring Boot 业务后端统一写法：DDD 领域模型分层（规则写在实体上）、以项目既有为准的编码规范、先写失败测试的 TDD 流程，附领域建模、测试策略、各层代码模式三份参考 | 1.0.0 |
 | DeepSeek Harness | [springboot-ddd-tdd](plugins/deepseek/springboot-ddd-tdd/) | 同一套技能的 DSH 原生插件：1 个技能，面向 Spring Boot + MyBatis-Plus | 1.0.0 |
+| 独立 Skill | [springboot-ddd-tdd](skills/springboot-ddd-tdd/) | 与上面两个插件里的技能是同一份内容，不绑定平台，入口是 `skills/springboot-ddd-tdd/SKILL.md` | — |
 
 ## 约定
 
 - **插件**放在 `plugins/<平台>/<插件名>/`。平台名和插件名都用小写字母加短横线，例如 `zcode`、`doubao`。
 - 插件目录名与插件清单里的 `name` 保持一致。每个插件自包含，清单、技能和参考文件都在插件目录内，可以整个目录单独拿去安装或发布。
 - **平台入口文件**：有的平台要求在仓库根目录放一份清单，才能把本仓库当作来源添加。这类文件按该平台的约定放在根目录，内容指向 `plugins/<平台>/` 下的插件。目前 `marketplace.json` 是 ZCode 的市场清单，`index.json` 是 DeepSeek Harness（format 1）的插件市场索引，两者互不影响。
-- **独立 Skill** 放在 `skills/<技能名>/`，入口是 `SKILL.md`，不绑定任何平台。要打包进某个插件的 Skill 直接放在那个插件的目录里，不在这里重复放。
+- **独立 Skill** 放在 `skills/<技能名>/`，入口是 `SKILL.md`，不绑定任何平台。要打包进某个插件的 Skill 直接放在那个插件的目录里，不在这里重复放。`springboot-ddd-tdd` 是目前的例外：它既打包进了同名插件，也在 `skills/` 下保留一份内容相同的独立副本，修改时三处一起改，见 [skills 说明](skills/README.md)。
 - **新增平台**：在 `plugins/` 下新建平台目录并补一份 `README.md`，再在上表登记。
 
 ## 安装
