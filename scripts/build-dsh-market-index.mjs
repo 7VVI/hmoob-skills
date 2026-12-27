@@ -41,6 +41,10 @@ const PLUGINS = [
     directory: "plugins/deepseek/realtime-data-engineer",
     keywords: ["实时数据工程师", "Flink", "Flink SQL", "实时计算", "DQC", "血缘分析", "realtime data engineering"],
   },
+  {
+    directory: "plugins/deepseek/springboot-ddd-tdd",
+    keywords: ["Spring Boot", "DDD", "TDD", "领域驱动设计", "测试驱动开发", "MyBatis-Plus", "Java", "编码规范"],
+  },
 ];
 
 async function readJson(file) {

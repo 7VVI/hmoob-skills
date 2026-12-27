@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Spring Boot DDD and TDD">
+  <path d="M15 3 25 9 15 15 5 9Z" fill="#DDF3F1" stroke="#0E7490" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M5 15.5 15 21.5 25 15.5M5 21.5 15 27.5 25 21.5" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="29.5" cy="28.5" r="5.5" fill="#ECFEFF" stroke="#0F766E" stroke-width="1.8"/>
+  <path d="m26.9 28.5 1.9 1.9 3.6-3.9" fill="none" stroke="#0F766E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

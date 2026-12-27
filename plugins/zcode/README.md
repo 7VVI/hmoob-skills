@@ -9,6 +9,7 @@
 | [y-ddd-skills](y-ddd-skills/) | DDD 领域驱动设计技能套件 | 1.0.0 |
 | [upgrade-impact-docs](upgrade-impact-docs/) | 对比两个版本或分支，自动生成升级文档（Markdown）与提测影响域分析表（xlsx） | 0.1.0 |
 | [realtime-data-engineer](realtime-data-engineer/) | 实时数据工程师技能套件：实时需求评审、任务开发、DQC、Flink SQL 审查、血缘影响分析、新人成长路径 | 1.0.0 |
+| [springboot-ddd-tdd](springboot-ddd-tdd/) | Spring Boot 业务后端统一写法：DDD 领域模型分层、以项目既有为准的编码规范、先写失败测试的 TDD 流程 | 1.0.0 |
 
 ## 插件格式
 

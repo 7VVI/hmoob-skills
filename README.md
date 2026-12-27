@@ -15,13 +15,15 @@
 │   │   ├── README.md         平台说明与安装方法
 │   │   ├── y-ddd-skills/     DDD 领域驱动设计技能套件
 │   │   ├── upgrade-impact-docs/  版本升级文档与提测影响域分析表生成插件
-│   │   └── realtime-data-engineer/  实时数据工程师技能套件
+│   │   ├── realtime-data-engineer/  实时数据工程师技能套件
+│   │   └── springboot-ddd-tdd/  Spring Boot 业务开发（DDD + TDD）统一写法
 │   ├── deepseek/             DeepSeek Harness 插件（DSH bundle）
 │   │   ├── README.md         平台说明、图文集成流程、市场安装与维护说明
 │   │   ├── images/           集成流程截图
 │   │   ├── y-ddd-skills/     DDD 领域驱动设计技能套件
 │   │   ├── upgrade-impact-docs/  版本升级文档与提测影响域分析表生成插件
-│   │   └── realtime-data-engineer/  实时数据工程师技能套件
+│   │   ├── realtime-data-engineer/  实时数据工程师技能套件
+│   │   └── springboot-ddd-tdd/  Spring Boot 业务开发（DDD + TDD）统一写法
 │   └── doubao/               豆包插件（预留，规划中）
 └── skills/                   不绑定平台的独立 Skill（预留，暂空）
 ```
@@ -36,6 +38,8 @@
 | DeepSeek Harness | [y-ddd-skills](plugins/deepseek/y-ddd-skills/) | 同一套 DDD 技能的 DSH 原生插件：7 个技能，Java/Kotlin + Spring/JPA 示例 | 1.0.0 |
 | DeepSeek Harness | [upgrade-impact-docs](plugins/deepseek/upgrade-impact-docs/) | 同一套发布文档技能的 DSH 原生插件：升级文档 + 影响域分析表，脚本仅需 Python 3.8+ 标准库 | 0.1.0 |
 | DeepSeek Harness | [realtime-data-engineer](plugins/deepseek/realtime-data-engineer/) | 同一套实时数据工程技能的 DSH 原生插件：6 个技能，面向阿里云 VVR + Flink SQL | 1.0.0 |
+| ZCode | [springboot-ddd-tdd](plugins/zcode/springboot-ddd-tdd/) | Spring Boot 业务后端统一写法：DDD 领域模型分层（规则写在实体上）、以项目既有为准的编码规范、先写失败测试的 TDD 流程，附领域建模、测试策略、各层代码模式三份参考 | 1.0.0 |
+| DeepSeek Harness | [springboot-ddd-tdd](plugins/deepseek/springboot-ddd-tdd/) | 同一套技能的 DSH 原生插件：1 个技能，面向 Spring Boot + MyBatis-Plus | 1.0.0 |
 
 ## 约定
 
@@ -63,12 +67,12 @@
    ```
 
    点击 **添加**。成功后 **已添加的索引源** 下会出现 **Hmoob 技能市场**。Git 索引源实际验证可用；Raw 地址 `https://raw.githubusercontent.com/7VVI/hmoob-skills/main/index.json` 可作为备用。
-3. 在 **发现** 的 `github:7VVI/hmoob-skills` / **Hmoob 技能市场** 下找到 `DDD 领域驱动设计技能套件`（`y-ddd-skills`）、`升级文档与影响域分析`（`upgrade-impact-docs`）和 `实时数据工程师`（`realtime-data-engineer`），按需分别点击 **安装**，核对来源后确认。
+3. 在 **发现** 的 `github:7VVI/hmoob-skills` / **Hmoob 技能市场** 下找到 `DDD 领域驱动设计技能套件`（`y-ddd-skills`）、`升级文档与影响域分析`（`upgrade-impact-docs`）、`实时数据工程师`（`realtime-data-engineer`）和 `Spring Boot 业务开发（DDD + TDD）`（`springboot-ddd-tdd`），按需分别点击 **安装**，核对来源后确认。
 4. 回到 **插件 → 已安装**，确认所需插件及其开关都已启用，然后到会话中使用技能。
 
 > 注意：插件页右上角的 **+ 添加插件** 弹窗用于安装单个插件包，不是添加插件市场的地方；其中的“安装源 → 自定义地址”是 npm 镜像设置，不要填本仓库地址。
 
-安装后的技能可直接对话触发，也可用 `/ddd-master`、`/upgrade-doc`、`/impact-analysis`、`/realtime-task-development` 等技能名显式调用。详见 [DeepSeek Harness 插件说明](plugins/deepseek/README.md)。
+安装后的技能可直接对话触发，也可用 `/ddd-master`、`/upgrade-doc`、`/impact-analysis`、`/realtime-task-development`、`/springboot-ddd-tdd` 等技能名显式调用。详见 [DeepSeek Harness 插件说明](plugins/deepseek/README.md)。
 
 ## DSH 索引更新
 

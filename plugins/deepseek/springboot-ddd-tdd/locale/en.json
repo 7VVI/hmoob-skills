@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Spring Boot DDD + TDD",
+    "description": "One skill for writing Spring Boot business backends the same way every time: DDD-style layering with behavior on entities, coding conventions that defer to the project's existing infrastructure, and test-driven development that starts from a failing test (JUnit 5 + Mockito, Maven or Gradle). Built for MyBatis-Plus services. After enabling, describe your task or type /springboot-ddd-tdd to start."
+  }
+}

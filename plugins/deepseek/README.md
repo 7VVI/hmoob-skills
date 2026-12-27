@@ -9,8 +9,9 @@
 | [y-ddd-skills](y-ddd-skills/) | DDD 领域驱动设计技能套件：核心概念、四层架构、战术设计、新项目开发、遗留系统重构、代码审查 | 1.0.0 | `^0.3.0-rc.4` |
 | [upgrade-impact-docs](upgrade-impact-docs/) | 对比两个版本或分支，生成升级文档（Markdown）与提测影响域分析表（xlsx） | 0.1.0 | `^0.3.0-rc.4` |
 | [realtime-data-engineer](realtime-data-engineer/) | 实时数据工程师技能套件：实时需求评审、任务开发、DQC、Flink SQL 审查、血缘影响分析、新人成长路径。内容面向阿里云 VVR + Flink SQL | 1.0.0 | `^0.3.0-rc.4` |
+| [springboot-ddd-tdd](springboot-ddd-tdd/) | Spring Boot 业务后端统一写法：DDD 领域模型分层、以项目既有为准的编码规范、先写失败测试的 TDD 流程。面向 Spring Boot + MyBatis-Plus | 1.0.0 | `^0.3.0-rc.4` |
 
-三个插件都有对应的 [ZCode 版](../zcode/)，业务技能内容一致；DSH 版增加了插件清单、Host 入口、图标与中英文插件介绍，并改写了技能中依赖平台的位置。
+四个插件都有对应的 [ZCode 版](../zcode/)，业务技能内容一致；DSH 版增加了插件清单、Host 入口、图标与中英文插件介绍，并改写了技能中依赖平台的位置。
 
 ## DSH 集成流程（图文）
 
@@ -56,26 +57,28 @@ git+https://github.com/7VVI/hmoob-skills.git
 | DDD 领域驱动设计技能套件 | `y-ddd-skills` | `1.0.0` | 7 个 DDD 技能 |
 | 升级文档与影响域分析 | `upgrade-impact-docs` | `0.1.0` | `upgrade-doc` 与 `impact-analysis` |
 | 实时数据工程师 | `realtime-data-engineer` | `1.0.0` | 6 个实时数据工程技能（VVR + Flink SQL） |
+| Spring Boot 业务开发（DDD + TDD） | `springboot-ddd-tdd` | `1.0.0` | 1 个技能：Spring Boot 业务后端的 DDD 分层、编码规范与 TDD 流程 |
 
 ![发现页中的插件卡片](images/03-discover-and-install.png)
 
-> 这张截图拍摄于新增 `realtime-data-engineer` 之前，所以只显示了前两张卡片；接入当前索引后还会看到「实时数据工程师」卡片。
+> 这张截图拍摄于新增 `realtime-data-engineer` 和 `springboot-ddd-tdd` 之前，所以只显示了前两张卡片；接入当前索引后还会看到「实时数据工程师」和「Spring Boot 业务开发（DDD + TDD）」卡片。
 
 分别点击每张卡片右侧的 **安装**，在弹出的确认框核对来源仓库为 `7VVI/hmoob-skills`、目录为 `plugins/deepseek/<插件名>`、版本与索引一致后确认。每个插件需要各自安装一次。索引把版本固定到完整 Git 提交，安装的是该提交下的包，不是未固定的 `main` 最新代码。
 
 ### 第 4 步：确认启用并开始使用
 
-安装完成后回到 **插件 → 已安装**，在 **已安装插件** 下确认出现 `Y-DDD 技能套件`、`升级文档与影响域分析` 和 `实时数据工程师`，并且各条目自己的开关处于开启状态。刚安装完如果列表未刷新，可点击右上角的 **刷新** 或重新打开插件页。
+安装完成后回到 **插件 → 已安装**，在 **已安装插件** 下确认出现 `Y-DDD 技能套件`、`升级文档与影响域分析`、`实时数据工程师` 和 `Spring Boot 业务开发（DDD + TDD）`，并且各条目自己的开关处于开启状态。刚安装完如果列表未刷新，可点击右上角的 **刷新** 或重新打开插件页。
 
-不需要手动配置技能目录。三个 Host 插件启用后会向 DSH 的技能注册表注册包内 `skills/` 中的技能：
+不需要手动配置技能目录。四个 Host 插件启用后会向 DSH 的技能注册表注册包内 `skills/` 中的技能：
 
 | 安装的插件 | 会话中出现的技能 |
 |---|---|
 | `y-ddd-skills` | `ddd-master`、`ddd-core-concepts`、`ddd-architecture`、`ddd-tactical-design`、`ddd-new-project`、`ddd-refactoring`、`ddd-code-review` |
 | `upgrade-impact-docs` | `upgrade-doc`、`impact-analysis` |
 | `realtime-data-engineer` | `realtime-data-requirement-review`、`realtime-task-development`、`data-quality-monitoring`、`flink-sql-code-review`、`data-lineage-impact-analysis`、`newcomer-growth-path` |
+| `springboot-ddd-tdd` | `springboot-ddd-tdd` |
 
-之后直接描述需求即可自动匹配；也可以首行输入 `/ddd-master`、`/upgrade-doc`、`/impact-analysis`、`/realtime-task-development` 等技能名显式调用。如果旧会话没有显示新技能，新开一个会话即可。
+之后直接描述需求即可自动匹配；也可以首行输入 `/ddd-master`、`/upgrade-doc`、`/impact-analysis`、`/realtime-task-development`、`/springboot-ddd-tdd` 等技能名显式调用。如果旧会话没有显示新技能，新开一个会话即可。
 
 ### 常见误区：“添加插件”弹窗不是添加插件市场
 
@@ -108,7 +111,7 @@ plugins/deepseek/<插件名>/
 - 技能目录更名或增删时，`index.js` 无需改动：它在 `list()` 时读取 `skills/`，从每个 `SKILL.md` 的 frontmatter 读取 `name` 与 `description`，正文在加载时按需读取。
 - 每个 `SKILL.md` 的 `name` 必须是 kebab-case，且与本技能目录名一致。
 - 插件图标同时出现在市场索引（内嵌 base64 data URL）和包内 `icon.svg`。修改图标后必须重新生成索引。
-- 三个 DSH 包互不依赖，也没有任何 npm 运行时依赖；`upgrade-impact-docs` 的运行脚本只用 Python 标准库，其余插件只包含技能说明和静态参考资料。
+- 四个 DSH 包互不依赖，也没有任何 npm 运行时依赖；`upgrade-impact-docs` 的运行脚本只用 Python 标准库，其余插件只包含技能说明和静态参考资料。
 
 ## 维护市场索引
 
@@ -144,3 +147,4 @@ DSH 的索引把每个版本固定到一个完整 Git 提交。发布或更新�
 - 在 Windows 的 DSH Desktop `0.3.0-rc.4` 上，三个包都已按索引生成的固定提交 Git 参数从 GitHub 安装成功，结果为 `application: applied`；会话技能目录出现 7 + 2 + 6 = 15 个技能，`skill` 工具能从安装目录加载正文并返回正确的 Base directory。`realtime-data-engineer` 已从本机 `@local/realtime-data-engineer` 链接切换为仓库市场包。
 - ZCode 版的清单、`skills` 路径、技能目录名与 `SKILL.md` 的 `name` 一致性，以及 `marketplace.json` 中三个条目与包版本的一致性已做静态校验；当前会话未在 ZCode 客户端内执行安装验证。
 - 插件图标和发现页的视觉呈现未通过截图验证；`plugins/deepseek/README.md` 所列的 Git 索引源是实际验证过的添加方式。
+- `springboot-ddd-tdd` 为后续新增，只做了以下检查：Host 入口通过 Node 语法检查，并用模拟 `ctx.skills` 验证四个包可列出 7 + 2 + 6 + 1 = 16 个技能，新包的 1 个技能能读取正文并解析 Base directory；ZCode 版清单、技能目录名、`SKILL.md` 的 `name` 与 `marketplace.json` 条目的名称 / 版本 / 描述一致性已做静态校验；图标已在无头浏览器中渲染核对。新包尚未在 DSH Desktop 和 ZCode 客户端内执行安装验证，`index.json` 的新条目也未用 DSH 的 `parseMarketIndex` 校验，发现页的呈现未验证。

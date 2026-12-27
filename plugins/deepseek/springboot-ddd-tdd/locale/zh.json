@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Spring Boot 业务开发（DDD + TDD）",
+    "description": "1 个技能：Spring Boot 业务后端的统一写法——DDD 领域模型分层（规则写在实体上）、以项目既有为准的编码规范、先写失败测试的 TDD 流程，附领域建模、测试策略和各层代码模式三份参考。面向 MyBatis-Plus 技术栈。启用后直接描述任务，或输入 /springboot-ddd-tdd 开始。"
+  }
+}

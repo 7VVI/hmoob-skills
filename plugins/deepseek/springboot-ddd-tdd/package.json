@@ -1,0 +1,39 @@
+{
+  "name": "springboot-ddd-tdd",
+  "version": "1.0.0",
+  "description": "One skill for writing Spring Boot business backends the same way every time: DDD-style layering with behavior on entities, coding conventions that defer to the project's existing infrastructure, and test-driven development that starts from a failing test. Examples target Spring Boot with MyBatis-Plus.",
+  "author": {
+    "name": "zhangyuhong"
+  },
+  "homepage": "https://github.com/7VVI/hmoob-skills/tree/main/plugins/deepseek/springboot-ddd-tdd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/7VVI/hmoob-skills.git",
+    "directory": "plugins/deepseek/springboot-ddd-tdd"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "springboot-ddd-tdd",
+  "version": "1.0.0",
+  "description": "Spring Boot 业务后端的统一写法：DDD 领域模型分层（规则写在实体上）、以项目既有为准的编码规范、先写失败测试的 TDD 流程，附领域建模、测试策略与各层代码模式三份参考。技术栈 Spring Boot + MyBatis-Plus。",
+  "author": {
+    "name": "zhangyuhong"
+  },
+  "skills": "./skills"
+}
